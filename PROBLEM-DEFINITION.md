@@ -18,8 +18,8 @@ There is a need for Medicine dispenser for Old age home. The machine has to disp
 |SL NO| Observation from Surveys |Requirements|
 |------|-------|----------|
 |01|Weight of Machine| Light weight, so it is portable|
-|02|Cost|It should be build under Rs4000|
-|03|Number of medicine it can dispense| It should 2-3 medicine|
+|02|Cost|It should be built under Rs4000|
+|03|Number of medicines it can dispense| It should 2-3 medicine|
 |04|Durability|It is built to withstand daily use and last over time|
 |05|Does the dispenser offer a user-friendly experience?| The overall operation of the dispenser is simple|
 |06|Dispenser should be hygienic|
@@ -40,7 +40,7 @@ hygienic and user-friendly. The machine can dispenser different types of medicin
 
 |SL NO|CONSTRAINT|
 |------|-------|
-|01|It should be build under Rs4000|
+|01|It should be built under Rs4000|
 |02|Dimensions should be 20x8x6cm|
 |03|The machine should last long|
 |04|It should provide 2 years of warranty|
